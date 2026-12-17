@@ -1,5 +1,3 @@
-# AI-Intelligence-Bot
-An automated AI news collection and newsletter generation system using n8n and Google Gemini.
 # AI Intelligence Bot 🤖
 
 An automated AI-powered news collection and newsletter generation system built using **n8n, Google Gemini, RSS Feeds, and Google Docs**.
